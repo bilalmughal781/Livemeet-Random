@@ -1,0 +1,8 @@
+{
+  "name": "LiveMeet – Random ",
+  "description": "An application that allows users to instantly video chat with random people around the world. The interface is clean, fast, and modern, offering a seamless and free video chat experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
